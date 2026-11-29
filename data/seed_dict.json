@@ -1,0 +1,137 @@
+[
+  {
+    "word": "quest",
+    "phonetic": "kwest",
+    "definition": "n. a long or arduous search for something; (in games) a mission or task given to a player",
+    "translation": "n. 探索，寻找；（游戏中的）任务",
+    "pos": "n/v",
+    "tag": "cet4",
+    "exchange": "s:quests/d:quested/i:questing/p:quested"
+  },
+  {
+    "word": "inventory",
+    "phonetic": "'invəntəri",
+    "definition": "n. a complete list of items such as property, goods in stock, or items carried by a character",
+    "translation": "n. 库存，清单；（游戏）背包，物品栏",
+    "pos": "n",
+    "tag": "cet6",
+    "exchange": "s:inventories"
+  },
+  {
+    "word": "equip",
+    "phonetic": "i'kwip",
+    "definition": "v. supply with the necessary items for a particular purpose",
+    "translation": "v. 装备，配备",
+    "pos": "v",
+    "tag": "cet4",
+    "exchange": "d:equipped/i:equipping/p:equipped/3:equips"
+  },
+  {
+    "word": "enemy",
+    "phonetic": "'enəmi",
+    "definition": "n. a person who is actively opposed or hostile to someone or something",
+    "translation": "n. 敌人，仇敌，敌军",
+    "pos": "n",
+    "tag": "zk gk",
+    "exchange": "s:enemies"
+  },
+  {
+    "word": "run",
+    "phonetic": "rʌn",
+    "definition": "v. move at a speed faster than a walk; operate or function",
+    "translation": "v. 跑，奔跑；运行，经营",
+    "pos": "v/n",
+    "tag": "zk gk",
+    "exchange": "p:ran/d:run/i:running/3:runs"
+  },
+  {
+    "word": "go",
+    "phonetic": "gəu",
+    "definition": "v. move from one place to another; travel",
+    "translation": "v. 去，走，前往",
+    "pos": "v",
+    "tag": "zk gk",
+    "exchange": "p:went/d:gone/i:going/3:goes"
+  },
+  {
+    "word": "craft",
+    "phonetic": "krɑ:ft",
+    "definition": "v. exercise skill in making (an object), typically by hand; n. skill in making things",
+    "translation": "v. 制作，精工打造；n. 工艺，手艺",
+    "pos": "n/v",
+    "tag": "cet4",
+    "exchange": "s:crafts/d:crafted/i:crafting/p:crafted"
+  },
+  {
+    "word": "damage",
+    "phonetic": "'dæmidʒ",
+    "definition": "n. physical harm caused to something in such a way as to impair its value, usefulness, or normal function",
+    "translation": "n. 伤害，损害；v. 损伤，破坏",
+    "pos": "n/v",
+    "tag": "zk gk",
+    "exchange": "s:damages/d:damaged/i:damaging/p:damaged"
+  },
+  {
+    "word": "shield",
+    "phonetic": "ʃi:ld",
+    "definition": "n. a broad piece of metal or another suitable material held by straps or a handle attached on one side, used as a protection against blows or missiles",
+    "translation": "n. 盾牌，护盾；v. 保护，遮挡",
+    "pos": "n/v",
+    "tag": "gk cet4",
+    "exchange": "s:shields/d:shielded/i:shielding/p:shielded"
+  },
+  {
+    "word": "attribute",
+    "phonetic": "ə'tribju:t",
+    "definition": "n. a quality or feature regarded as a characteristic or inherent part of someone or something",
+    "translation": "n. 属性，特质；v. 把……归因于",
+    "pos": "n/v",
+    "tag": "cet4",
+    "exchange": "s:attributes/d:attributed/i:attributing/p:attributed"
+  },
+  {
+    "word": "stamina",
+    "phonetic": "'stæminə",
+    "definition": "n. the ability to sustain prolonged physical or mental effort",
+    "translation": "n. 耐力，精力，体力",
+    "pos": "n",
+    "tag": "toefl gre",
+    "exchange": ""
+  },
+  {
+    "word": "consumable",
+    "phonetic": "kən'sju:məbl",
+    "definition": "n. an item that is intended to be used up and then replaced; adj. intended to be used up",
+    "translation": "n. 消耗品；adj. 可消耗的",
+    "pos": "n/adj",
+    "tag": "",
+    "exchange": "s:consumables"
+  },
+  {
+    "word": "potion",
+    "phonetic": "'pəuʃən",
+    "definition": "n. a liquid with healing, magical, or poisonous properties",
+    "translation": "n. 药水，魔药，一剂",
+    "pos": "n",
+    "tag": "gre",
+    "exchange": "s:potions"
+  },
+  {
+    "word": "critical",
+    "phonetic": "'kritikəl",
+    "definition": "adj. expressing adverse or disapproving comments; having a decisive or crucial importance",
+    "translation": "adj. 关键的，决定性的；暴击的；批评的",
+    "pos": "adj",
+    "tag": "cet4",
+    "exchange": ""
+  },
+  {
+    "word": "sword",
+    "phonetic": "sɔ:d",
+    "definition": "n. a weapon with a long metal blade and a hilt with a hand guard",
+    "translation": "n. 剑，刀",
+    "pos": "n",
+    "tag": "zk gk",
+    "exchange": "s:swords"
+  }
+]
